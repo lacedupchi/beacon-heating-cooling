@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beacon Heating and Cooling | Manteno & Chicago HVAC</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #222; background: #f7f9fc; }
+    header { background: #0a2540; color: white; padding: 1.5rem 1rem; text-align: center; }
+    header h1 { font-size: 1.8rem; margin-bottom: 0.3rem; }
+    .phone { font-size: 1.6rem; font-weight: bold; color: #4fc3f7; text-decoration: none; display: inline-block; margin: 0.5rem 0; }
+    .phone:hover { text-decoration: underline; }
+    .tagline { font-size: 1rem; opacity: 0.9; }
+    nav { background: #123c69; padding: 0.8rem; text-align: center; }
+    nav a { color: white; margin: 0 1rem; text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+    section { max-width: 900px; margin: 2rem auto; padding: 0 1.2rem; }
+    h2 { color: #0a2540; margin-bottom: 1rem; font-size: 1.5rem; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+    .service { background: white; padding: 1.2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .reviews { background: white; padding: 1.5rem; border-radius: 8px; }
+    .review { margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #eee; }
+    .stars { color: #f4b400; }
+    form { background: white; padding: 1.5rem; border-radius: 8px; }
+    input, textarea { width: 100%; padding: 0.8rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; }
+    button { background: #0a2540; color: white; border: none; padding: 0.9rem 1.8rem; font-size: 1.1rem; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #123c69; }
+    footer { background: #0a2540; color: white; text-align: center; padding: 1.5rem; margin-top: 2rem; }
+    footer a { color: #4fc3f7; }
+    @media (max-width: 600px) {
+      .phone { font-size: 1.4rem; }
+      nav a { display: block; margin: 0.4rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Beacon Heating and Cooling</h1>
+    <p class="tagline">Reliable HVAC Service • Manteno & Greater Chicago Area</p>
+    <a class="phone" href="tel:7736171027">773-617-1027</a>
+  </header>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service"><strong>Furnace</strong><br>Repair, maintenance & installation</div>
+      <div class="service"><strong>Air Conditioning</strong><br>Service, repair & new systems</div>
+      <div class="service"><strong>HVAC Service</strong><br>Full system diagnostics & tune-ups</div>
+      <div class="service"><strong>Rooftop Units</strong><br>Commercial & residential</div>
+      <div class="service"><strong>Exhaust Fans</strong><br>Installation & service</div>
+      <div class="service"><strong>Boilers</strong><br>Repair & maintenance</div>
+      <div class="service"><strong>Water Heaters</strong><br>Service & replacement</div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="reviews">
+      <p>See what customers say about Beacon Heating and Cooling on Google.</p>
+      <div class="review">
+        <span class="stars">★★★★★</span>
+        <p>"Add your best Google reviews here once you have them. Fast, professional service."</p>
+      </div>
+      <p style="margin-top:1rem;"><a href="https://www.google.com/search?q=Beacon+Heating+and+Cooling+Manteno" target="_blank" style="color:#0a2540;font-weight:bold;">View all Google reviews →</a></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="margin-bottom:1rem;">Call or text <strong>773-617-1027</strong> for service in the Manteno / Chicago area.</p>
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="tel" name="phone" placeholder="Phone number" required>
+      <textarea name="message" rows="4" placeholder="What do you need? (furnace, AC, etc.)" required></textarea>
+      <button type="submit">Request Service</button>
+    </form>
+    <p style="margin-top:1rem;font-size:0.9rem;color:#555;">Or just call: <a href="tel:7736171027">773-617-1027</a></p>
+  </section>
+
+  <footer>
+    <p>Beacon Heating and Cooling</p>
+    <p><a href="tel:7736171027">773-617-1027</a> • Serving Manteno & Greater Chicago</p>
+    <p style="margin-top:0.5rem;font-size:0.85rem;">Licensed & insured • Local HVAC specialists</p>
+  </footer>
+</body>
+</html>
